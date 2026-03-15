@@ -1,0 +1,15 @@
+D:\Code\UNI\Patterns\Materials\SoftwareEngineeringDesignPatterns\src\C#\CreationalPatterns\AbstractFactory\MyExample\MyExample\bin\Debug\net10.0\MyExample.exe
+D:\Code\UNI\Patterns\Materials\SoftwareEngineeringDesignPatterns\src\C#\CreationalPatterns\AbstractFactory\MyExample\MyExample\bin\Debug\net10.0\MyExample.deps.json
+D:\Code\UNI\Patterns\Materials\SoftwareEngineeringDesignPatterns\src\C#\CreationalPatterns\AbstractFactory\MyExample\MyExample\bin\Debug\net10.0\MyExample.runtimeconfig.json
+D:\Code\UNI\Patterns\Materials\SoftwareEngineeringDesignPatterns\src\C#\CreationalPatterns\AbstractFactory\MyExample\MyExample\bin\Debug\net10.0\MyExample.dll
+D:\Code\UNI\Patterns\Materials\SoftwareEngineeringDesignPatterns\src\C#\CreationalPatterns\AbstractFactory\MyExample\MyExample\bin\Debug\net10.0\MyExample.pdb
+D:\Code\UNI\Patterns\Materials\SoftwareEngineeringDesignPatterns\src\C#\CreationalPatterns\AbstractFactory\MyExample\MyExample\obj\Debug\net10.0\MyExample.GeneratedMSBuildEditorConfig.editorconfig
+D:\Code\UNI\Patterns\Materials\SoftwareEngineeringDesignPatterns\src\C#\CreationalPatterns\AbstractFactory\MyExample\MyExample\obj\Debug\net10.0\MyExample.AssemblyInfoInputs.cache
+D:\Code\UNI\Patterns\Materials\SoftwareEngineeringDesignPatterns\src\C#\CreationalPatterns\AbstractFactory\MyExample\MyExample\obj\Debug\net10.0\MyExample.AssemblyInfo.cs
+D:\Code\UNI\Patterns\Materials\SoftwareEngineeringDesignPatterns\src\C#\CreationalPatterns\AbstractFactory\MyExample\MyExample\obj\Debug\net10.0\MyExample.csproj.CoreCompileInputs.cache
+D:\Code\UNI\Patterns\Materials\SoftwareEngineeringDesignPatterns\src\C#\CreationalPatterns\AbstractFactory\MyExample\MyExample\obj\Debug\net10.0\MyExample.sourcelink.json
+D:\Code\UNI\Patterns\Materials\SoftwareEngineeringDesignPatterns\src\C#\CreationalPatterns\AbstractFactory\MyExample\MyExample\obj\Debug\net10.0\MyExample.dll
+D:\Code\UNI\Patterns\Materials\SoftwareEngineeringDesignPatterns\src\C#\CreationalPatterns\AbstractFactory\MyExample\MyExample\obj\Debug\net10.0\refint\MyExample.dll
+D:\Code\UNI\Patterns\Materials\SoftwareEngineeringDesignPatterns\src\C#\CreationalPatterns\AbstractFactory\MyExample\MyExample\obj\Debug\net10.0\MyExample.pdb
+D:\Code\UNI\Patterns\Materials\SoftwareEngineeringDesignPatterns\src\C#\CreationalPatterns\AbstractFactory\MyExample\MyExample\obj\Debug\net10.0\MyExample.genruntimeconfig.cache
+D:\Code\UNI\Patterns\Materials\SoftwareEngineeringDesignPatterns\src\C#\CreationalPatterns\AbstractFactory\MyExample\MyExample\obj\Debug\net10.0\ref\MyExample.dll

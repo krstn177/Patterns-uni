@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Code\\UNI\\Patterns\\Materials\\SoftwareEngineeringDesignPatterns\\src\\C#\\CreationalPatterns\\AbstractFactory\\MyExample\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{83E0A926-B49F-47C2-81C7-3A0610502CEA}|MyExample\\MyExample.csproj|d:\\code\\uni\\patterns\\materials\\softwareengineeringdesignpatterns\\src\\c#\\creationalpatterns\\abstractfactory\\myexample\\myexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83E0A926-B49F-47C2-81C7-3A0610502CEA}|MyExample\\MyExample.csproj|solutionrelative:myexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83E0A926-B49F-47C2-81C7-3A0610502CEA}|MyExample\\MyExample.csproj|d:\\code\\uni\\patterns\\materials\\softwareengineeringdesignpatterns\\src\\c#\\creationalpatterns\\abstractfactory\\myexample\\myexample\\client\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83E0A926-B49F-47C2-81C7-3A0610502CEA}|MyExample\\MyExample.csproj|solutionrelative:myexample\\client\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83E0A926-B49F-47C2-81C7-3A0610502CEA}|MyExample\\MyExample.csproj|d:\\code\\uni\\patterns\\materials\\softwareengineeringdesignpatterns\\src\\c#\\creationalpatterns\\abstractfactory\\myexample\\myexample\\cars\\audisedan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83E0A926-B49F-47C2-81C7-3A0610502CEA}|MyExample\\MyExample.csproj|solutionrelative:myexample\\cars\\audisedan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Brand.cs",
+              "DocumentMoniker": "D:\\Code\\UNI\\Patterns\\Materials\\SoftwareEngineeringDesignPatterns\\src\\C#\\CreationalPatterns\\AbstractFactory\\MyExample\\MyExample\\Client\\Brand.cs",
+              "RelativeDocumentMoniker": "MyExample\\Client\\Brand.cs",
+              "ToolTip": "D:\\Code\\UNI\\Patterns\\Materials\\SoftwareEngineeringDesignPatterns\\src\\C#\\CreationalPatterns\\AbstractFactory\\MyExample\\MyExample\\Client\\Brand.cs",
+              "RelativeToolTip": "MyExample\\Client\\Brand.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T13:14:25.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AudiSedan.cs",
+              "DocumentMoniker": "D:\\Code\\UNI\\Patterns\\Materials\\SoftwareEngineeringDesignPatterns\\src\\C#\\CreationalPatterns\\AbstractFactory\\MyExample\\MyExample\\Cars\\AudiSedan.cs",
+              "RelativeDocumentMoniker": "MyExample\\Cars\\AudiSedan.cs",
+              "ToolTip": "D:\\Code\\UNI\\Patterns\\Materials\\SoftwareEngineeringDesignPatterns\\src\\C#\\CreationalPatterns\\AbstractFactory\\MyExample\\MyExample\\Cars\\AudiSedan.cs",
+              "RelativeToolTip": "MyExample\\Cars\\AudiSedan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T13:12:05.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Code\\UNI\\Patterns\\Materials\\SoftwareEngineeringDesignPatterns\\src\\C#\\CreationalPatterns\\AbstractFactory\\MyExample\\MyExample\\Program.cs",
+              "RelativeDocumentMoniker": "MyExample\\Program.cs",
+              "ToolTip": "D:\\Code\\UNI\\Patterns\\Materials\\SoftwareEngineeringDesignPatterns\\src\\C#\\CreationalPatterns\\AbstractFactory\\MyExample\\MyExample\\Program.cs",
+              "RelativeToolTip": "MyExample\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBoAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T12:17:23.95Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
